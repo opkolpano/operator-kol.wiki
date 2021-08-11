@@ -23,3 +23,7 @@ Email: info@opkol.com.tr
 [Operatör Kol ve Pano Sistemleri](http://www.ziyasan.com)
 
 [Pano Taşıyıcı Kol Sistemleri](http://www.ziyasan.com.tr)
+
+[Hasta Yatağı](http://www.radikalmedikal.com)
+
+[Hasta Yatağı Kiralama](http://www.hurriyetmedikal.com)
