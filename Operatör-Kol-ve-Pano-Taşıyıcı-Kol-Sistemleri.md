@@ -21,3 +21,5 @@ Tel: +90 (212) 486 03 90  -  Fax: +90 (212) 486 01 65
 Email: info@opkol.com.tr
 
 [Operatör Kol ve Pano Sistemleri](http://www.ziyasan.com)
+
+[Pano Taşıyıcı Kol Sistemleri](http://www.ziyasan.com.tr)
